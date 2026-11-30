@@ -1,0 +1,30 @@
+{
+  "as_of": "2026-11-30",
+  "mode": "mock",
+  "source": {
+    "label": "Agmarknet demo fixture - replace with live data before production",
+    "url": "https://agmarknet.gov.in/",
+    "date": "2026-11-30",
+    "mock": true
+  },
+  "crops": {
+    "wheat": {
+      "name_en": "wheat",
+      "name_hi": "गेहूँ",
+      "markets": [
+        {"name_en": "Hardoi", "name_hi": "हरदोई", "distance_km": 12, "modal_price": 2425, "trend_en": "slightly rising", "trend_hi": "थोड़ा बढ़ता हुआ"},
+        {"name_en": "Shahabad", "name_hi": "शाहाबाद", "distance_km": 31, "modal_price": 2390, "trend_en": "steady", "trend_hi": "स्थिर"},
+        {"name_en": "Sitapur", "name_hi": "सीतापुर", "distance_km": 58, "modal_price": 2450, "trend_en": "rising", "trend_hi": "बढ़ता हुआ"}
+      ]
+    },
+    "mustard": {
+      "name_en": "mustard",
+      "name_hi": "सरसों",
+      "markets": [
+        {"name_en": "Hardoi", "name_hi": "हरदोई", "distance_km": 12, "modal_price": 6120, "trend_en": "steady", "trend_hi": "स्थिर"},
+        {"name_en": "Shahabad", "name_hi": "शाहाबाद", "distance_km": 31, "modal_price": 6085, "trend_en": "slightly falling", "trend_hi": "थोड़ा घटता हुआ"},
+        {"name_en": "Sitapur", "name_hi": "सीतापुर", "distance_km": 58, "modal_price": 6150, "trend_en": "steady", "trend_hi": "स्थिर"}
+      ]
+    }
+  }
+}

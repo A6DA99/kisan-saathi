@@ -1,0 +1,11 @@
+node_modules/
+frontend/dist/
+.env
+.env.*
+!.env.example
+*.log
+backend/runtime/*.json
+backend/runtime/*.db
+backend/runtime/*.db-shm
+backend/runtime/*.db-wal
+!backend/runtime/.gitkeep

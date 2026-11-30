@@ -1,0 +1,14 @@
+.git
+.gitignore
+.env
+.env.*
+!.env.example
+**/node_modules
+frontend/dist
+backend/runtime/*
+!backend/runtime/.gitkeep
+backend/test
+*.log
+coverage
+.DS_Store
+Thumbs.db

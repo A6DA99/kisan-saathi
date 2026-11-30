@@ -1,0 +1,31 @@
+services:
+  kisan-saathi:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: kisan-saathi:demo
+    restart: unless-stopped
+    ports:
+      - "${APP_PORT:-8787}:8787"
+    environment:
+      PORT: "8787"
+      DEMO_MODE: "${DEMO_MODE:-true}"
+      DATA_MODE: "${DATA_MODE:-mock}"
+      WEATHER_MODE: "${WEATHER_MODE:-mock}"
+      MANDI_MODE: "${MANDI_MODE:-mock}"
+      KISAN_DB_PATH: /app/backend/runtime/kisan-saathi.db
+      AGMARKNET_API_URL: "${AGMARKNET_API_URL:-}"
+      AGMARKNET_API_KEY: "${AGMARKNET_API_KEY:-}"
+      STT_API_URL: "${STT_API_URL:-}"
+      STT_API_KEY: "${STT_API_KEY:-}"
+    volumes:
+      - kisan_saathi_data:/app/backend/runtime
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:8787/api/health').then(r=>{if(!r.ok)process.exit(1)}).catch(()=>process.exit(1))"]
+      interval: 10s
+      timeout: 3s
+      start_period: 10s
+      retries: 5
+
+volumes:
+  kisan_saathi_data:

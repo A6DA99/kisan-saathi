@@ -1,0 +1,18 @@
+{
+  "season": "RMS 2027-28 / KMS 2026-27",
+  "unit": "INR per quintal",
+  "values": {
+    "wheat": 2610,
+    "mustard": 6613,
+    "chickpea": 5958,
+    "rice": 2441,
+    "maize": 2410,
+    "pearl-millet": 2900,
+    "pigeonpea": 8450,
+    "groundnut": 7517
+  },
+  "sources": [
+    {"label":"PIB MSP for Rabi crops 2027-28","url":"https://www.pib.gov.in/PressReleasePage.aspx?PRID=2316941&lang=1&reg=3","last_verified":"2026-11-30"},
+    {"label":"PIB MSP for Kharif crops 2026-27","url":"https://www.pib.gov.in/PressReleasePage.aspx?PRID=2269182&lang=1&reg=3","last_verified":"2026-11-30"}
+  ]
+}

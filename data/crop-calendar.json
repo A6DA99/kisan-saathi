@@ -1,0 +1,53 @@
+[
+  {
+    "id": "wheat", "name_en": "wheat", "name_hi": "गेहूँ", "seasons": ["rabi"], "soils": ["loam", "clay-loam"], "water": "medium",
+    "demo_advice_en": "inspect for yellow rust before applying any plant-protection product.",
+    "demo_advice_hi": "किसी भी दवा से पहले पीला रतुआ जाँचें।",
+    "source": {"label": "ICAR Indian Institute of Wheat and Barley Research", "url": "https://iiwbr.icar.gov.in/", "mock": false}
+  },
+  {
+    "id": "mustard", "name_en": "mustard", "name_hi": "सरसों", "seasons": ["rabi"], "soils": ["loam", "sandy-loam"], "water": "low",
+    "demo_advice_en": "avoid unnecessary irrigation around flowering.", "demo_advice_hi": "फूल आने पर बिना जरूरत सिंचाई न करें।",
+    "source": {"label": "ICAR Directorate of Rapeseed-Mustard Research", "url": "https://www.drmr.res.in/", "mock": false}
+  },
+  {
+    "id": "chickpea", "name_en": "chickpea", "name_hi": "चना", "seasons": ["rabi"], "soils": ["loam", "clay-loam"], "water": "low",
+    "demo_advice_en": "avoid standing water and inspect pods for borer damage.", "demo_advice_hi": "पानी न रुकने दें और फली छेदक की जाँच करें।",
+    "source": {"label": "ICAR Indian Institute of Pulses Research", "url": "https://iipr.icar.gov.in/", "mock": false}
+  },
+  {
+    "id": "potato", "name_en": "potato", "name_hi": "आलू", "seasons": ["rabi"], "soils": ["loam", "sandy-loam"], "water": "medium",
+    "demo_advice_en": "keep the ridge moist but not waterlogged.", "demo_advice_hi": "मेड़ों में नमी रखें लेकिन पानी न भरने दें।",
+    "source": {"label": "ICAR Central Potato Research Institute", "url": "https://cpri.icar.gov.in/", "mock": false}
+  },
+  {
+    "id": "rice", "name_en": "rice", "name_hi": "धान", "seasons": ["kharif"], "soils": ["clay", "clay-loam"], "water": "high",
+    "demo_advice_en": "monitor water depth and inspect for leaf damage.", "demo_advice_hi": "पानी की गहराई देखें और पत्तियों की क्षति जाँचें।",
+    "source": {"label": "ICAR National Rice Research Institute", "url": "https://icar-nrri.in/", "mock": false}
+  },
+  {
+    "id": "maize", "name_en": "maize", "name_hi": "मक्का", "seasons": ["kharif", "rabi"], "soils": ["loam", "sandy-loam"], "water": "medium",
+    "demo_advice_en": "inspect the whorl for fall armyworm damage.", "demo_advice_hi": "पौधे की गोभ में फॉल आर्मीवर्म की क्षति जाँचें।",
+    "source": {"label": "ICAR Indian Institute of Maize Research", "url": "https://iimr.icar.gov.in/", "mock": false}
+  },
+  {
+    "id": "pearl-millet", "name_en": "pearl millet", "name_hi": "बाजरा", "seasons": ["kharif"], "soils": ["sandy-loam", "loam"], "water": "low",
+    "demo_advice_en": "keep the field weed-free during early growth.", "demo_advice_hi": "शुरुआती बढ़वार में खरपतवार नियंत्रित रखें।",
+    "source": {"label": "ICAR Indian Institute of Millets Research", "url": "https://millets.res.in/", "mock": false}
+  },
+  {
+    "id": "pigeonpea", "name_en": "pigeonpea", "name_hi": "अरहर", "seasons": ["kharif"], "soils": ["loam", "clay-loam"], "water": "low",
+    "demo_advice_en": "avoid waterlogging and inspect flowers and pods.", "demo_advice_hi": "जलभराव रोकें और फूल तथा फलियाँ जाँचें।",
+    "source": {"label": "ICAR Indian Institute of Pulses Research", "url": "https://iipr.icar.gov.in/", "mock": false}
+  },
+  {
+    "id": "sugarcane", "name_en": "sugarcane", "name_hi": "गन्ना", "seasons": ["annual"], "soils": ["loam", "clay-loam"], "water": "high",
+    "demo_advice_en": "use irrigation according to soil moisture and field drainage.", "demo_advice_hi": "मिट्टी की नमी और निकास देखकर सिंचाई करें।",
+    "source": {"label": "ICAR Indian Institute of Sugarcane Research", "url": "https://iisr.icar.gov.in/", "mock": false}
+  },
+  {
+    "id": "groundnut", "name_en": "groundnut", "name_hi": "मूंगफली", "seasons": ["kharif"], "soils": ["sandy-loam", "loam"], "water": "low",
+    "demo_advice_en": "avoid standing water and inspect leaves for spots.", "demo_advice_hi": "जलभराव रोकें और पत्तियों पर धब्बे जाँचें।",
+    "source": {"label": "ICAR Directorate of Groundnut Research", "url": "https://www.dgr.org.in/", "mock": false}
+  }
+]

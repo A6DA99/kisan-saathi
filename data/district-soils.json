@@ -1,0 +1,6 @@
+{
+  "Hardoi": {"soil":"loam","label_en":"mainly loam/alluvial","label_hi":"मुख्यतः दोमट/जलोढ़","note":"District-level default; use the farmer's Soil Health Card for field decisions."},
+  "Sitapur": {"soil":"loam","label_en":"mainly loam/alluvial","label_hi":"मुख्यतः दोमट/जलोढ़","note":"District-level default; use the farmer's Soil Health Card for field decisions."},
+  "Lucknow": {"soil":"clay-loam","label_en":"loam to clay-loam","label_hi":"दोमट से चिकनी दोमट","note":"District-level default; use the farmer's Soil Health Card for field decisions."},
+  "source": {"label":"Soil Health Card official portal","url":"https://soilhealth.dac.gov.in/","last_verified":"2026-11-30"}
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Kisan Saathi",
+  "short_name": "Kisan Saathi",
+  "description": "Voice-first farming guidance for schemes, crops and mandi prices",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f0e5",
+  "theme_color": "#174a32",
+  "icons": [
+    {"src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable"}
+  ]
+}

@@ -1,0 +1,138 @@
+[
+  {
+    "id": "pm-kisan",
+    "name": "PM-KISAN",
+    "name_hi": "प्रधानमंत्री किसान सम्मान निधि",
+    "summary": "Income support for eligible landholding farmer families, subject to exclusion categories.",
+    "documents": ["Aadhaar", "bank account", "land record"],
+    "steps": ["Check land record", "complete eKYC", "register or check status on the official portal"],
+    "helpline": "155261 or 011-24300606",
+    "rules": {"requires":["land_acres"],"states":"all","note":"Exclusion categories and land records require official verification."},
+    "source": {
+      "label": "PM-KISAN official portal",
+      "url": "https://pmkisan.gov.in/homenew.aspx",
+      "last_verified": "2026-11-30"
+    }
+  },
+  {
+    "id": "pmfby",
+    "name": "PMFBY Crop Insurance",
+    "name_hi": "प्रधानमंत्री फसल बीमा योजना",
+    "summary": "Crop insurance for farmers growing notified crops in notified areas with insurable interest.",
+    "documents": ["identity proof", "bank details", "land record or permitted tenancy document", "crop sowing details"],
+    "steps": ["Confirm the crop and area notification", "check the enrolment deadline", "apply through the official portal, bank or authorized channel"],
+    "helpline": "14447",
+    "rules": {"requires":["district","crop"],"states":"all","note":"Crop and area must be in the current state notification."},
+    "source": {
+      "label": "PMFBY official portal",
+      "url": "https://pmfby.gov.in/",
+      "last_verified": "2026-11-30"
+    }
+  },
+  {
+    "id": "kcc",
+    "name": "Kisan Credit Card",
+    "name_hi": "किसान क्रेडिट कार्ड",
+    "summary": "Short-term agricultural credit for eligible owner cultivators, tenants, sharecroppers and farmer groups.",
+    "documents": ["application form", "identity and address proof", "land or cultivation documents", "photograph"],
+    "steps": ["Approach a participating bank", "submit cultivation and identity documents", "complete the bank assessment"],
+    "helpline": "Ask the participating bank or Kisan Call Centre",
+    "rules": {"requires":["district"],"states":"all","note":"Owner cultivators, tenants, sharecroppers and eligible groups may apply; bank appraisal is final."},
+    "source": {
+      "label": "myScheme KCC eligibility",
+      "url": "https://rules.myscheme.gov.in/en/check-eligibility/kcc",
+      "last_verified": "2026-11-30"
+    }
+  },
+  {
+    "id": "soil-health-card",
+    "name": "Soil Health Card",
+    "name_hi": "मृदा स्वास्थ्य कार्ड",
+    "summary": "Soil nutrient testing and fertilizer recommendations delivered through state agriculture departments.",
+    "documents": ["farm location", "land or farmer details requested by the state department"],
+    "steps": ["Contact the local agriculture office or soil testing facility", "provide the field location", "collect the test advisory"],
+    "helpline": "Kisan Call Centre 1800-180-1551",
+    "rules": {"requires":["district"],"states":"all","note":"Field sampling and state laboratory availability apply."},
+    "source": {
+      "label": "Soil Health Card official portal",
+      "url": "https://soilhealth.dac.gov.in/",
+      "last_verified": "2026-11-30"
+    }
+  },
+  {
+    "id": "pm-kusum",
+    "name": "PM-KUSUM",
+    "name_hi": "पीएम कुसुम",
+    "summary": "State-implemented support for eligible solar agricultural pumps and decentralized solar projects.",
+    "documents": ["identity proof", "land or pump details", "bank details", "state-specific application documents"],
+    "steps": ["Check the state implementing agency notice", "select the applicable component", "apply only through the official state channel"],
+    "helpline": "Use the MNRE or state nodal agency contact",
+    "rules": {"requires":["state","land_acres"],"states":"all","note":"Component and application window are state-specific."},
+    "source": {
+      "label": "MNRE PM-KUSUM portal",
+      "url": "https://pmkusum.mnre.gov.in/",
+      "last_verified": "2026-11-30"
+    }
+  },
+  {
+    "id": "pmksy",
+    "name": "PMKSY Per Drop More Crop",
+    "name_hi": "प्रधानमंत्री कृषि सिंचाई योजना",
+    "summary": "State-implemented support for micro-irrigation and water-use efficiency under applicable components.",
+    "documents": ["farmer identity", "land record", "bank details", "irrigation proposal requested by the state"],
+    "steps": ["Check the state horticulture or agriculture department window", "confirm component and subsidy rules", "apply through the authorized channel"],
+    "helpline": "State agriculture or horticulture department",
+    "rules": {"requires":["state","land_acres"],"states":"all","note":"Subsidy component and beneficiary share are state-specific."},
+    "source": {
+      "label": "Department of Agriculture and Farmers Welfare",
+      "url": "https://pmksy.gov.in/",
+      "last_verified": "2026-11-30"
+    }
+  },
+  {
+    "id": "pkvy",
+    "name": "Paramparagat Krishi Vikas Yojana",
+    "name_hi": "परंपरागत कृषि विकास योजना",
+    "summary": "Cluster-based support for organic farming through state implementation.",
+    "documents": ["farmer and land details", "cluster or group information requested by the state"],
+    "steps": ["Contact the district agriculture office", "ask about an active organic cluster", "complete state verification"],
+    "helpline": "District agriculture office",
+    "rules": {"requires":["district","land_acres"],"states":"all","note":"Requires an active local cluster or group."},
+    "source": {
+      "label": "PGS India official portal",
+      "url": "https://pgsindia-ncof.gov.in/",
+      "last_verified": "2026-11-30"
+    }
+  },
+  {
+    "id": "aif",
+    "name": "Agriculture Infrastructure Fund",
+    "name_hi": "कृषि अवसंरचना निधि",
+    "summary": "Financing support for eligible post-harvest and community farming infrastructure projects.",
+    "documents": ["project report", "identity or entity documents", "land or lease details", "bank assessment documents"],
+    "steps": ["Prepare a project proposal", "apply on the official portal", "complete lender appraisal"],
+    "helpline": "Use the official AIF portal support",
+    "rules": {"requires":["state"],"states":"all","note":"Project and lender appraisal determine final eligibility."},
+    "source": {
+      "label": "Agriculture Infrastructure Fund official portal",
+      "url": "https://agriinfra.dac.gov.in/",
+      "last_verified": "2026-11-30"
+    }
+  },
+  {
+    "id":"up-krishak-accident","name":"UP Mukhyamantri Krishak Durghatna Kalyan Yojana","name_hi":"उत्तर प्रदेश मुख्यमंत्री कृषक दुर्घटना कल्याण योजना",
+    "summary":"State assistance in eligible farmer accident cases, subject to official claim verification.",
+    "documents":["identity proof","residence and farmer/land record","accident and medical or death records as applicable","bank details"],
+    "steps":["Contact the tehsil/revenue office","submit the prescribed claim and records","track district verification"],
+    "helpline":"Tehsil or district revenue office","rules":{"requires":["district"],"states":["Uttar Pradesh"],"note":"Accident category, residence, farmer relationship and claim time limits require official verification."},
+    "source":{"label":"UP Board of Revenue scheme guidelines","url":"https://bor.up.nic.in/pdf/bd479fb3-b355-4183-89a7-4cfb0efb368f---050320055612PM.pdf","last_verified":"2026-11-30"}
+  },
+  {
+    "id":"up-agri-mechanization","name":"UP Agricultural Mechanization Support","name_hi":"उत्तर प्रदेश कृषि यंत्रीकरण सहायता",
+    "summary":"Application-window based support for listed farm machinery under Uttar Pradesh agriculture department notices.",
+    "documents":["farmer registration","identity and bank details","land/farming details","machinery quotation or invoice when requested"],
+    "steps":["Check the current booking notice","register or log in on the official agriculture portal","apply within the open window"],
+    "helpline":"District agriculture office","rules":{"requires":["district","land_acres"],"states":["Uttar Pradesh"],"note":"Machine category, reservation, booking window and subsidy limits change by notice."},
+    "source":{"label":"UP Agriculture Department","url":"https://agridarshan.up.gov.in/","last_verified":"2026-11-30"}
+  }
+]
